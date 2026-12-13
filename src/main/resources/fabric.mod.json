@@ -3,9 +3,9 @@
 	"id": "falling_trees_better",
 	"version": "${version}",
 	"name": "Falling Trees Better",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "The better Falling Tree Mod",
 	"authors": [
-		"Me!"
+		"ModdyDev"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
