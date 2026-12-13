@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "falling_trees_better",
+	"version": "${version}",
+	"name": "Falling Trees Better",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/falling_trees_better/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moddy.falling_trees_better.FallingTreesBetter"
+		],
+		"client": [
+			"com.moddy.falling_trees_better.client.FallingTreesBetterClient"
+		]
+	},
+	"mixins": [
+		"falling_trees_better.mixins.json",
+		{
+			"config": "falling_trees_better.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
